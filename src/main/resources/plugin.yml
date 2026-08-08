@@ -1,0 +1,14 @@
+name: UpGame
+version: 1.0.0
+main: com.example.upgame.UpGamePlugin
+api-version: '1.21'
+author: Custom
+description: 플레이어 A 위에 플레이어 B가 고정되고 자원을 공유하는 플러그인
+commands:
+  upgame:
+    description: 업고 가는 게임 명령어
+    usage: /upgame <start|stop|set|status>
+    permission: upgame.admin
+permissions:
+  upgame.admin:
+    default: op
